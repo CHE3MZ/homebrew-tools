@@ -10,21 +10,21 @@ class Octorun < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/CHE3MZ/octorun/releases/download/v1.6.3/octorun-aarch64-apple-darwin.tar.gz"
-      sha256 "2590e91eb7d23f7bcd8fcd346c461f9a6acc22d29f229f8a9778e98822a4256c"
+      url "https://github.com/CHE3MZ/octorun/releases/download/v1.7.0/octorun-aarch64-apple-darwin.tar.gz"
+      sha256 "1a9fbc49b845cb196a14284a26a63512a06b0cf0b22a8f90a1bc4149cafd9b43"
     else
-      url "https://github.com/CHE3MZ/octorun/releases/download/v1.6.3/octorun-x86_64-apple-darwin.tar.gz"
-      sha256 "b18e81083d136db7773d12ddc3b322c6bdbe5a5e2076a11de910252bea11c1d4"
+      url "https://github.com/CHE3MZ/octorun/releases/download/v1.7.0/octorun-x86_64-apple-darwin.tar.gz"
+      sha256 "b259ea81abeae85e4471ed622d9a2f2b5b1fad01302d1d7d430e2a47974f7d8a"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/CHE3MZ/octorun/releases/download/v1.6.3/octorun-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "d67e5f371d7c099953a1f18ed19e2ced5d14dad28773571a8279436ec557e606"
+      url "https://github.com/CHE3MZ/octorun/releases/download/v1.7.0/octorun-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "077696fa49ba8a59cd90c1dadb7d822b1691918f46ec7060e1b1b893dca8f4d2"
     else
-      url "https://github.com/CHE3MZ/octorun/releases/download/v1.6.3/octorun-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "4d67f596f9cda87767a6246213dfb023a11bc3622273b141806bb91fa7858728"
+      url "https://github.com/CHE3MZ/octorun/releases/download/v1.7.0/octorun-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "f678a56f31c7469ac911b8c02ea20c399f413a7ad6231533ef908794c324f101"
     end
   end
 
